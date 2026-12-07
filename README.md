@@ -4,25 +4,6 @@ Spring Boot REST API + React (Vite) frontend egy állatkert állatainak, fajaina
 etetéseinek és állatorvosi bejegyzéseinek nyilvántartására, JWT alapú hitelesítéssel és
 szerepkör alapú jogosultságkezeléssel (RBAC).
 
-## Indítás
-
-**1. Backend** (Java 25+, Maven – IntelliJ-ben a `pom.xml` Maven projektként betöltve)
-
-- Futtasd az `AllatkertApplication` osztályt (IntelliJ: zöld ▶ gomb a `main` metódus mellett)
-- A szerver a `http://localhost:9090` címen indul, és minden indításkor tesztadatokkal tölti fel a memóriában lévő H2 adatbázist.
-
-**2. Frontend** (Node.js 20+)
-
-```
-cd frontend
-npm install
-npm run dev
-```
-
-Utána nyisd meg: **http://localhost:5173**
-
-A Vite dev szerver a `/api` és `/auth` kéréseket továbbítja a backendnek (lásd `vite.config.js`).
-
 ## Bemutató fiókok
 
 | Felhasználónév | Jelszó      | Szerepkör   | Megjegyzés                                  |
